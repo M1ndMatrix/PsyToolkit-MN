@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Keep local research files and reports private
+/data/
+/private/
+/output/
+*.csv
+!examples/synthetic.csv
+paired.svg
+output.json
